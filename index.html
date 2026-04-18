@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechHindi Blog - Technology, Finance & Tips in Hindi</title>
+  <meta name="description" content="Hindi mein technology, finance aur online earning tips. Roz naye articles padhein." />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; color: #222; line-height: 1.7; }
+
+    /* HEADER */
+    header { background: #1a1a2e; color: #fff; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; height: 60px; position: sticky; top: 0; z-index: 100; }
+    .logo { font-size: 20px; font-weight: 700; color: #fff; text-decoration: none; }
+    .logo span { color: #7eb8f7; }
+    nav a { color: #ccc; text-decoration: none; margin-left: 20px; font-size: 14px; transition: color 0.2s; }
+    nav a:hover { color: #fff; }
+
+    /* HERO */
+    .hero { background: linear-gradient(135deg, #16213e, #0f3460); color: #fff; padding: 50px 24px; text-align: center; }
+    .hero .badge { background: rgba(126,184,247,0.2); color: #7eb8f7; font-size: 12px; padding: 4px 14px; border-radius: 20px; display: inline-block; margin-bottom: 14px; }
+    .hero h1 { font-size: 32px; font-weight: 700; margin-bottom: 14px; line-height: 1.3; }
+    .hero p { font-size: 16px; opacity: 0.8; max-width: 600px; margin: 0 auto 20px; }
+    .hero a.btn { background: #7eb8f7; color: #0f3460; padding: 10px 28px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 14px; display: inline-block; }
+
+    /* ADSENSE TOP BANNER - aapna ad code yahan lagao */
+    .ad-banner { background: #fff; border: 1px dashed #ccc; text-align: center; padding: 20px; margin: 20px auto; max-width: 728px; font-size: 13px; color: #999; }
+
+    /* MAIN LAYOUT */
+    .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 300px; gap: 30px; }
+    @media (max-width: 768px) { .container { grid-template-columns: 1fr; } nav { display: none; } }
+
+    /* ARTICLES */
+    .articles-grid { display: flex; flex-direction: column; gap: 20px; }
+    .article-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.07); transition: transform 0.2s; }
+    .article-card:hover { transform: translateY(-2px); }
+    .article-card .card-body { padding: 18px 20px; }
+    .article-card .category { font-size: 12px; color: #0f3460; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+    .article-card h2 { font-size: 18px; font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+    .article-card h2 a { color: #1a1a2e; text-decoration: none; }
+    .article-card h2 a:hover { color: #0f3460; }
+    .article-card p { font-size: 14px; color: #555; margin-bottom: 12px; }
+    .article-card .meta { font-size: 12px; color: #999; display: flex; gap: 14px; flex-wrap: wrap; }
+    .article-card .meta span { display: flex; align-items: center; gap: 4px; }
+    .read-more { color: #0f3460; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .read-more:hover { text-decoration: underline; }
+
+    /* SIDEBAR */
+    .sidebar { display: flex; flex-direction: column; gap: 20px; }
+    .sidebar-widget { background: #fff; border-radius: 10px; padding: 18px 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+    .sidebar-widget h3 { font-size: 15px; font-weight: 700; color: #1a1a2e; border-bottom: 2px solid #0f3460; padding-bottom: 8px; margin-bottom: 14px; }
+    .ad-sidebar { background: #f0f4ff; border: 1px dashed #7eb8f7; text-align: center; padding: 30px 10px; color: #666; font-size: 12px; border-radius: 8px; }
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag-cloud a { background: #f0f4ff; color: #0f3460; font-size: 12px; padding: 5px 12px; border-radius: 20px; text-decoration: none; transition: background 0.2s; }
+    .tag-cloud a:hover { background: #0f3460; color: #fff; }
+    .popular-list { list-style: none; }
+    .popular-list li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 14px; }
+    .popular-list li:last-child { border-bottom: none; }
+    .popular-list a { color: #222; text-decoration: none; }
+    .popular-list a:hover { color: #0f3460; }
+
+    /* FOOTER */
+    footer { background: #1a1a2e; color: #aaa; text-align: center; padding: 24px; font-size: 13px; margin-top: 40px; }
+    footer a { color: #7eb8f7; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="index.html" class="logo">Tech<span>Hindi</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Technology</a>
+    <a href="#">Finance</a>
+    <a href="#">Earning Tips</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">Hindi mein Best Tech Blog</div>
+  <h1>Technology & Earning Tips<br>Apni Bhasha Mein</h1>
+  <p>Roz naye articles — technology, finance, aur online earning ke baare mein, bilkul simple Hindi mein.</p>
+  <a href="#articles" class="btn">Articles Padhein</a>
+</div>
+
+<!-- TOP AD BANNER -->
+<div class="ad-banner">
+  <!-- Google AdSense Code Yahan Paste Karein -->
+  [ AdSense Banner Ad — 728x90 ]
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container" id="articles">
+
+  <!-- ARTICLES -->
+  <main class="articles-grid">
+
+    <div class="article-card">
+      <div class="card-body">
+        <div class="category">Earning Tips</div>
+        <h2><a href="article.html">2025 mein Ghar Baithe Paise Kaise Kamayein — Top 10 Tarike</a></h2>
+        <p>Aaj ke digital zamane mein online earning ke hazaron raaste hain. Is article mein hum dekhenge sabse asaan aur tried-tested methods jo aap aaj se shuru kar sakte ho — bina kisi investment ke.</p>
+        <div class="meta">
+          <span>&#128197; April 18, 2025</span>
+          <span>&#9201; 5 min read</span>
+        </div>
+        <br>
+        <a href="article.html" class="read-more">Poora Padhein &rarr;</a>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <div class="card-body">
+        <div class="category">Technology</div>
+        <h2><a href="article.html">Best Free AI Tools jo aapki zindagi asaan bana denge</a></h2>
+        <p>2025 mein AI tools itne powerful ho gaye hain ki aap unse koi bhi kaam minute mein kar sakte ho. Yahan hain top 7 free AI tools jo aapko zaroor use karne chahiye.</p>
+        <div class="meta">
+          <span>&#128197; April 10, 2025</span>
+          <span>&#9201; 3 min read</span>
+        </div>
+        <br>
+        <a href="article.html" class="read-more">Poora Padhein &rarr;</a>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <div class="card-body">
+        <div class="category">Finance</div>
+        <h2><a href="article.html">SIP vs FD — 2025 mein kahan lagayein apna paisa?</a></h2>
+        <p>Naye investors ke liye SIP aur FD dono confusing lagte hain. Aaj hum simple language mein samjhenge dono ke fayde aur nuksan, aur decide karenge aapke liye kya sahi hai.</p>
+        <div class="meta">
+          <span>&#128197; April 3, 2025</span>
+          <span>&#9201; 4 min read</span>
+        </div>
+        <br>
+        <a href="article.html" class="read-more">Poora Padhein &rarr;</a>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <div class="card-body">
+        <div class="category">Mobile Tips</div>
+        <h2><a href="article.html">Android phone ki battery life 2x karne ke 8 asaan tips</a></h2>
+        <p>Kya aapka phone jaldi discharge ho jaata hai? Ye 8 simple settings change karke aap apni battery almost double kar sakte ho — koi app download karne ki zaroorat nahi.</p>
+        <div class="meta">
+          <span>&#128197; March 28, 2025</span>
+          <span>&#9201; 3 min read</span>
+        </div>
+        <br>
+        <a href="article.html" class="read-more">Poora Padhein &rarr;</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- AdSense Sidebar Ad -->
+    <div class="sidebar-widget">
+      <div class="ad-sidebar">
+        <!-- Google AdSense Code Yahan Paste Karein -->
+        [ AdSense Ad — 300x250 ]
+      </div>
+    </div>
+
+    <!-- Popular Posts -->
+    <div class="sidebar-widget">
+      <h3>Popular Articles</h3>
+      <ul class="popular-list">
+        <li><a href="article.html">Freelancing se ₹50,000/month kaise kamayein</a></li>
+        <li><a href="article.html">YouTube channel shuru karne ka sahi tarika</a></li>
+        <li><a href="article.html">Free mein website kaise banayein 2025</a></li>
+        <li><a href="article.html">Mutual Funds: Beginner's Guide Hindi mein</a></li>
+        <li><a href="article.html">ChatGPT se paise kaise kamayein</a></li>
+      </ul>
+    </div>
+
+    <!-- Tags -->
+    <div class="sidebar-widget">
+      <h3>Topics</h3>
+      <div class="tag-cloud">
+        <a href="#">Earning</a>
+        <a href="#">AI Tools</a>
+        <a href="#">Finance</a>
+        <a href="#">Mobile Tips</a>
+        <a href="#">Freelancing</a>
+        <a href="#">YouTube</a>
+        <a href="#">Investment</a>
+        <a href="#">Tech News</a>
+      </div>
+    </div>
+
+    <!-- About Widget -->
+    <div class="sidebar-widget">
+      <h3>Hamare Baare Mein</h3>
+      <p style="font-size:14px; color:#555;">TechHindi Blog par aapko milenge technology, finance aur online earning ke baare mein helpful articles — bilkul simple Hindi mein.</p>
+    </div>
+
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2025 TechHindi Blog. Sab haq surakshit hain.</p>
+  <p style="margin-top: 8px;">
+    <a href="#">Privacy Policy</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </p>
+</footer>
+
+</body>
+</html>
